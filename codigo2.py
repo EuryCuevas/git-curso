@@ -1,2 +1,2 @@
-nombre = "Makooo"
+nombre = "maicol"
 print("Hola" + nombre) 
